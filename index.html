@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Connect Four HTML Skeleton</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <dialog id="playDialog">
+      <form method="dialog">
+        <label for="playerOneInput">Player One Name:</label>
+        <input type="text" id="playerOneInput" name="playerOneInput" required />
+        <label for="playerTwoInput">Player Two Name:</label>
+        <input type="text" id="playerTwoInput" name="playerTwoInput" required />
+        <button type="button" id="startBtn">Start Game</button>
+      </form>
+    </dialog>
+    <dialog id="gameOverDialog">
+      <form method="dialog">
+        <p id="gameOverMessage"></p>
+        <button type="button" id="restartBtn">Restart Game</button>
+      </form>
+    </dialog>
+
+    <div id="playerTurn"></div>
+    <div id="boardDiv"></div>
+    <button id="resetBtn">Reset Game</button>
+
+    
+  </body>
+</html>

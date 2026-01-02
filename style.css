@@ -1,0 +1,115 @@
+html, button, input{
+    font-family: AMATIC SC, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px;
+    gap: 24px;
+    background-color: #f0e68c;
+    height: 80vh;
+    margin: 0;
+    color: brown;
+    font-weight: 900;
+    font-size: 5em;
+}
+.cell{
+    width: 120px;
+    height: 120px;
+    font-family: AMATIC SC, sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    background-color: #ffe4b5;
+    border: 4px solid beige;
+    border-radius: 64px;
+    cursor: pointer;
+    color: brown;
+    box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.2);
+}
+.cell:hover{
+    background-color: #ffdab9;
+}
+#boardDiv{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 16px;
+    height: 450px;
+    width: 400px;
+}
+dialog{
+    border: none;
+    border-radius: 24px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0 8px 0px 0;
+    width: 80vw;
+    height: 80vh;
+    font-size: 4rem;
+    background-color: #C8F08C;
+    color: brown;
+    font-weight: 900; 
+    padding: 32px;
+}
+form{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    padding: 0;
+}
+input{
+    font-size: 2rem;
+    border-radius: 16px;
+    border: 0;
+    text-align: center;
+    height: 72px;
+    width: 480px;
+    background-color: #ffe4b5;
+    color: brown;
+    font-weight: 900;
+    font-size: 1em;
+    padding: 16px;
+}
+input:focus{
+    outline: none;
+}
+button{
+    font-size: 2rem;
+    border-radius: 16px;
+    border: 0;
+    height: 80px;
+    width: 200px;
+    background-color: brown;
+    color: white;
+    font-weight: 900;
+    cursor: pointer;
+    margin-top: 16px;
+}
+#resetBtn{
+    font-size:2rem;
+    padding: 8px;
+}
+button:hover{
+    background-color: #995d42;
+}
+#gameOverDialog{
+    width: 50vw;
+    height: 45vh;
+    font-size: 5rem;
+}
+#gameOverDialog form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    gap: 16px;
+}
+#gameOverMessage{
+    margin: 0;
+    padding: 0;
+}
